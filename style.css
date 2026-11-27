@@ -148,7 +148,7 @@ a {
 .socials {
   list-style: none;
   padding: 0;
-  margin: 28px 0 0;
+  margin: 0 0 16px;
   display: flex;
   justify-content: center;
   gap: 12px;
